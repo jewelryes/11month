@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title> Para sa napakaganda kong gf >< </title>
+<link rel="icon" href="mybabyicon.jpeg" type="image/x-icon">
+ <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  color-scheme:light;
+  --bg:#ffb6d1;    
+  --dot:#ffc8dc;   
+  --card:#fff5f9; 
+  --pink:#c2185b;  
+  --soft:#ff85b3;  
+  --text:#5a1f3a;  
+  --on:#fff;      
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Nunito,system-ui,sans-serif;color:var(--text);line-height:1.6;
+  background:var(--bg) radial-gradient(var(--dot) 3px,transparent 4px) 0 0/34px 34px;
+  text-align:center;overflow-x:hidden;
+}
+h1,h2,.hand{font-family:'Gochi Hand',cursive;font-weight:400;line-height:1.15}
+h1{font-size:2.8rem;color:var(--pink)}
+h2{font-size:2rem;margin-bottom:1rem}
+
+
+header,section,footer{padding:2.5rem 1rem;max-width:960px;margin:auto}
+nav{display:flex;justify-content:center;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem}
+button,nav a,.btn{
+  font:700 1rem Nunito,sans-serif;cursor:pointer;text-decoration:none;
+  background:var(--pink);color:var(--on);border:0;border-radius:99px;
+  padding:.7rem 1.3rem;box-shadow:0 4px 0 var(--soft);
+}
+button:active,nav a:active,.btn:active{transform:translateY(4px);box-shadow:none}
+:focus-visible{outline:3px dashed var(--text);outline-offset:3px}
+.card{background:var(--card);border:3px solid var(--soft);border-radius:28px;padding:1.5rem}
+[hidden]{display:none!important}
+
+
+#letter{margin-top:1rem;text-align:left;font-size:1.1rem}
+.envelope{font-size:5rem;display:block;margin-bottom:.5rem}
+
+
+.polaroid{background:#fff;color:#5a1f3a;padding:12px 12px 8px;max-width:420px;margin:0 auto 1.2rem;
+  box-shadow:0 10px 25px #0003;transform:rotate(-2deg)}
+.photo{aspect-ratio:1;display:grid;place-items:center;font-size:6rem;background:#ffd1e3;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+#caption{font-size:1.5rem;padding-top:.4rem}
+.controls{display:flex;justify-content:center;gap:.6rem;flex-wrap:wrap}
+#dots{display:flex;justify-content:center;flex-wrap:wrap;margin-top:1rem}
+#dots button{width:14px;height:14px;padding:0;margin:5px;background:var(--soft);box-shadow:none}
+#dots button[aria-current="true"]{background:var(--pink)}
+
+
+#viewer{margin:auto;border:3px solid var(--soft);border-radius:20px;padding:1rem;background:var(--card);text-align:center}
+#viewer::backdrop{background:#000b}
+#big{display:block;max-width:80vw;max-height:70vh;margin:0 auto 1rem}
+
+.grid{display:grid;gap:1.2rem}
+.grid p{min-height:3.5rem;margin-bottom:1rem}
+#no{position:relative;transition:left .2s,top .2s}
+
+.heart{position:fixed;pointer-events:none;animation:float 1.6s ease-out forwards;z-index:9}
+@keyframes float{to{transform:translateY(-160px) scale(1.5);opacity:0}}
+
+
+@media (min-width:600px){
+  h1{font-size:4rem}
+  .card{padding:2rem}
+}
+
+@media (min-width:900px){
+  h1{font-size:5rem}
+  h2{font-size:2.6rem}
+  .grid{grid-template-columns:1fr 1fr}
+  button:hover,nav a:hover,.btn:hover{filter:brightness(1.1)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .heart{display:none}
+  #no{transition:none}
+}
+a:hover{
+  background-color:pink;
+  color:black;
+}
+button:hover{
+  background-color:pink;
+  color:black;
+}
+/* Peony bouquet */
+.bouquet{display:flex;flex-wrap:wrap;justify-content:center;max-width:330px;margin:auto}
+.bouquet button{width:33%;padding:0;background:none;box-shadow:none;margin:-4px 0;transition:transform .25s}
+.bouquet button:active,.bouquet button.open{transform:scale(1.2);box-shadow:none}
+.bouquet img{display:block;width:100%}
+.wrap{width:220px;max-width:80%;height:150px;margin:-10px auto 1rem;background:#ff85b3;
+  clip-path:polygon(0 0,50% 18%,100% 0,62% 100%,38% 100%);
+  display:grid;place-items:center;font-size:3rem}
+#reason{min-height:3.5rem;font-size:1.2rem}
+
+.heart{position:fixed;pointer-events:none;animation:float 1.6s ease-out forwards;z-index:9}
+@keyframes float{to{transform:translateY(-160px) scale(1.5);opacity:0}}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Happy 11th Monthsary, Bebi! >< 🎀</h1>
+  <p>Sorry bebi kung puro away tayo lately :( <br>
+    Sana sa araw na 'to, mawala
+    lahat ng mga sakit at sugat na dala-dala mo. <br> 
+    As you can see sa mga buttons bebi, may tatlong part itong website hihi.
+  </p>
+  <nav>
+    <a href="#message">My message</a>
+    <a href="#gallery">Photos</a>
+    <a href="#fun">Surprise</a>
+  </nav>
+</header>
+
+<section id="message">
+  <div class="card">
+    <span class="envelope" id="envelope">💌</span>
+    <button id="openBtn" aria-expanded="false">Open my letter</button>
+    <div id="letter" hidden>
+  
+      <p>Hi, my bebi! </p>
+      <p> I am always grateful for having you in my life. <br> <br>
+      Patawarin mo ako baby if naging unfair man ako at may mga pagkukulang sayo. <br>
+    Tanging hangad ko lang lagi ay ang maging masaya ka at hindi ka saktan. 11 months na tayo hon! parang kahapon lang. <br>
+  Salamat sa palaging pag-unawa mo sa akin at pag-stay kahit na alam ko na mahirap akong mahalin. <br> <br>
+
+Mahal na mahal kita baby, palagi. Kahit sa mga oras man na hindi tayo nagkakaintindihan, hindi yun naging rason para sukuan kita.
+Asahan mong kahit na anong mangyari ay mananatili pa rin akong nasa tabi mo at hinding-hindi na kita pababayaan. Palagi kong 
+gagawan ng paraan ang lahat ng bagay para lamang maramdaman mo yung pagbabago ko na dati mo nang hinihingi. <br>
+<br> I'm willing to change. Alam kong mahirap minsan at alam ko kung gaano kita labis na nasaktan lalo na sa naging ugali ko lately.
+<br> <br>
+
+Sakit lang din na hindi ko nagawa yung ipinangako ko dati nung nililigawan kita na hinding-hindi ka masasaktan sa akin. Pero wala eh,
+sinusubok talaga tayo minsan. Sana 'wag kang sumuko na mahalin ako kahit na sa mga oras na feeling mo tapusin nalang yung natatanging maging solusyon para maging mapayapa tayo. <br> 
+
+<br> Ikaw ang payapang gusto ko, ikaw ang payapang habang-buhay kong hahanap-hanapin kasi ikaw yung pahinga ko. <br> <br>
+Mahal na mahal kita bebi at kahit na ano man ang mangyari, hinding-hindi magbabago yung pagmamahal na mayroon ako sa'yo. 
+Ikaw yung tanging babaeng hinahangad kong malagyan ng singsing sa daliri at ang babaeng mamahalin ko hanggang sa oras na
+pumuti man ang mga buhok ko. Salamat sa katatagan mo ng loob baby. <br> <br>
+
+Alam kong marami kang pinagdadaanan at alam ko kung gaano ka unfair ang buhay sayo minsan&mdash;Hindi mo deserve ang lahat ng
+negative things na nangyayari bebi. I know how fragile your heart is and asahan mong 
+gagawin ko ang lahat ng makakaya ko para sabayan ka sa bawat laban mo sa buhay. <br> <br>
+
+Hindi ka nag-iisa bebi, kasama mo ako
+. Palagi mong tandaan na proud ako palagi sa bawat hakbang at progress na ginagawa mo sa buhay.
+Palagi akong isa sa mga tatayo at papalakpak sa bawat tagumpay na makakamit mo.
+<br> <br>
+
+Sana sa pamamagitan ng website na ito, mapawi na lahat ng sugat na binigay ko sayo. Sana maramdaman mo ulit na ligtas ka sa mga kamay ko
+at hindi ako isa sa kanila&mdash;kakampi mo ako palagi.
+Nandito lang ako hon, hinding-hindi kita iiwan kailan man. <br>
+
+Enjoy this day bebi and I will always pray for our success. Ipinapanalangin ko rin 
+na sana the life would be kind and gentle to you na. I will always love you baby&mdash;I mean it. <br> <br>
+Sa muli, Happy 11th Monthsary, hon! Mahal na mahal kita palagi <3. </p>
+   <br>   <p> Nagmamahal, your poging bebi 💕</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <p> Enjoy mo yung little slideshow sa ibaba bebi. Marami pa sana akong i-add pero <br>
+    I'll save it para sa next montsary (ay, na spoil na) </p> <br> <br>
+
+  <h2>Slideshow</h2>
+  <div class="polaroid" id="frame">
+    <div class="photo" id="photo"></div>
+    <p class="hand" id="caption"></p>
+  </div>
+  <div class="controls">
+    <button id="prev">Previous</button>
+    <button id="play">Play</button>
+    <button id="next">Next</button>
+    <button id="view">View photo</button>
+    <button id="download">Download photo</button>
+  </div>
+  <div id="dots"></div>
+  <dialog id="viewer" aria-label="Photo viewer">
+    <img id="big" alt="">
+    <button id="close">Close</button>
+  </dialog>
+</section>
+
+<div class="card" id="fun">
+  <div class="bouquet" id="bouquet"></div>
+  <div class="wrap">🎀</div>
+  <p id="reason" aria-live="polite">Flowers for you baby!
+  Rare masyado mahanap yung favorite flower mo, parang ikaw bebi (corny). <br>
+   Tap ikaw ng peony hon.</p>
+</div>
+
+<footer><button id="hearts">Send hearts if you love me 💗</button></footer>
+
+<script>
+
+function peonySVG(background = true){
+  const rings = [[9,1,"#f78fb3"],[8,.82,"#fba6c3"],[7,.64,"#f67ca8"],[6,.47,"#fcb8d0"],[5,.31,"#ee6497"]];
+  const petal = "M0 0C-60-30-95-100-70-150Q-50-180-25-160Q0-188 25-160Q50-180 70-150C95-100 60-30 0 0Z";
+  let art = "";
+  rings.forEach(([count, size, color], i) => {
+    for (let n = 0; n < count; n++)
+      art += `<path d="${petal}" fill="${color}" stroke="#d94f86" stroke-width="3" transform="rotate(${n*360/count + i*23}) scale(${size})"/>`;
+  });
+  art += '<circle r="20" fill="#ffd45e"/>';
+  return "data:image/svg+xml," + encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -200 400 400" width="800" height="800">${background ? '<rect x="-200" y="-200" width="400" height="400" fill="#ffd1e3"/>' : ""}${art}</svg>`);
+}
+const PEONY = peonySVG();
+const slides = [
+  {src:"luckyman.png", caption:"I am the luckiest man!"},
+  {src:"smile.jpg", caption:"Cute-cute ikaw here bebi"},
+  {src:"pretty.jpeg", caption:"My favorite smile AAAAAA"},
+  {src:"cute.png", caption: "Crush ko 'to guys"},
+  {src:"kiss.png", caption:"<3"}
+];
+const reasons = [
+  "Thank you for being there palagi sa tabi ko hon",
+  "Thank you sa pag-intindi mo bebi",
+  "Thank you sa mga gifts and days na you always made me feel special",
+  "Mahal na mahal kita palagi bebi! I am always here for you <3"
+];
+
+const $ = id => document.getElementById(id);
+let current = 0, timer = null, r = 0;
+
+
+function show(i){
+  current = (i + slides.length) % slides.length;
+  const s = slides[current];
+  if (s.src) {
+    const img = new Image();
+    img.src = s.src;
+    img.alt = s.caption;
+    $("photo").replaceChildren(img);
+  } else $("photo").textContent = s.emoji;
+  $("caption").textContent = s.caption;
+  [...$("dots").children].forEach((d,n) => d.setAttribute("aria-current", n === current));
+}
+function makeDots(){
+  $("dots").replaceChildren(...slides.map((_,n) => {
+    const b = document.createElement("button");
+    b.setAttribute("aria-label", "Photo " + (n+1));
+    b.onclick = () => show(n);
+    return b;
+  }));
+}
+$("prev").onclick = () => show(current - 1);
+$("next").onclick = () => show(current + 1);
+$("play").onclick = () => {
+  if (timer) { clearInterval(timer); timer = null; }
+  else timer = setInterval(() => show(current + 1), 2500);
+  $("play").textContent = timer ? "Pause" : "Play";
+};
+
+
+let startX = 0;
+$("frame").addEventListener("touchstart", e => startX = e.touches[0].clientX, {passive:true});
+$("frame").addEventListener("touchend", e => {
+  const dx = e.changedTouches[0].clientX - startX;
+  if (Math.abs(dx) > 40) show(current + (dx < 0 ? 1 : -1));
+});
+
+
+function photoURL(){
+  const s = slides[current];
+  if (s.src) return s.src;
+
+  const c = document.createElement("canvas");
+  c.width = c.height = 800;
+  const x = c.getContext("2d");
+  x.fillStyle = "#ffd1e3";
+  x.fillRect(0, 0, 800, 800);
+  x.font = "320px sans-serif";
+  x.textAlign = "center";
+  x.textBaseline = "middle";
+  x.fillText(s.emoji, 400, 400);
+  return c.toDataURL("image/png");
+}
+$("view").onclick = () => {
+  if (timer) $("play").click();
+  $("big").src = photoURL();
+  $("big").alt = slides[current].caption;
+  $("viewer").showModal();
+};
+$("close").onclick = () => $("viewer").close();
+$("download").onclick = () => {
+  const a = document.createElement("a");
+  a.href = photoURL();
+  a.download = slides[current].src ? slides[current].src.split("/").pop() : "memory-" + (current + 1) + ".png";
+  document.body.append(a);
+  a.click();
+  a.remove();
+};
+
+
+function burst(){
+  for (let i = 0; i < 18; i++) {
+    const h = document.createElement("span");
+    h.className = "heart";
+    h.textContent = ["💖","💗","🌸","🎀"][i % 4];
+    h.style.left = Math.random()*90 + "vw";
+    h.style.top = 40 + Math.random()*55 + "vh";
+    h.style.fontSize = 1 + Math.random()*1.5 + "rem";
+    document.body.append(h);
+    setTimeout(() => h.remove(), 1600);
+  }
+}
+$("hearts").onclick = burst;
+
+$("openBtn").onclick = () => {
+  const opening = $("letter").hidden;
+  $("letter").hidden = !opening;
+  $("openBtn").textContent = opening ? "Close letter" : "Open my letter";
+  $("openBtn").setAttribute("aria-expanded", opening);
+  $("envelope").textContent = opening ? "💝" : "💌";
+  if (opening) burst();
+};
+
+const bloom = peonySVG(false);
+for (let n = 0; n < 6; n++) {
+  const b = document.createElement("button");
+  b.setAttribute("aria-label", "Peony " + (n + 1));
+  const img = new Image();
+  img.src = bloom;
+  img.alt = "";
+  b.append(img);
+  b.onclick = () => {
+    [...$("bouquet").children].forEach(f => f.classList.toggle("open", f === b));
+    $("reason").textContent = reasons[n % reasons.length];
+    burst();
+  };
+  $("bouquet").append(b);
+}
+
+makeDots();
+show(0);
+</script>
+</body>
+</html>
